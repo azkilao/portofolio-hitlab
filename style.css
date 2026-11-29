@@ -36,6 +36,9 @@ body {
 }
 
 .nav-link {
+    position: sticky;
+    z-index: 100;
+    top: 0;
     color: #292522;
     text-decoration: none;
     font-size: 13px;
@@ -201,6 +204,110 @@ body {
 
 .submit-button:hover {
     background-color: #4d1d2a;
+}
+
+/* DARK MODE */
+
+body.dark-mode {
+    background-color: #292522;
+    color: #f7f3ed;
+}
+
+.dark-mode .header,
+.dark-mode .hero-section {
+    background-color: #292522;
+}
+
+.dark-mode .header {
+    border-bottom-color: #514740;
+}
+
+.dark-mode .header-title,
+.dark-mode .hero-title,
+.dark-mode .section-title {
+    color: #d99aa5;
+}
+
+.dark-mode .nav-link,
+.dark-mode .hero-description {
+    color: #e0d5cc;
+}
+
+.dark-mode .about-section {
+    background-color: #4d1d2a;
+}
+
+.dark-mode .skills-section,
+.dark-mode .contact-section {
+    background-color: #332d29;
+}
+
+.dark-mode .skills-table {
+    background-color: #403832;
+}
+
+.dark-mode .table-body td {
+    color: #f7f3ed;
+    border-color: #514740;
+}
+
+.dark-mode .table-row:hover {
+    background-color: #514740;
+}
+
+.dark-mode .contact-form {
+    color: white;
+}
+
+.dark-mode .form-input,
+.dark-mode .form-textarea {
+    background-color: #403832;
+    color: white;
+    border-color: #71645a;
+}
+
+.dark-mode .form-label {
+    color: #e5b2bb;
+}
+
+.dark-mode .footer,
+.dark-mode .extra-section {
+    background-color: #1c1917;
+}
+
+/* DARK MODE BUTTON */
+
+.theme-button {
+    padding: 9px 16px;
+    background-color: #702c3b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.theme-button:hover {
+    background-color: #4d1d2a;
+}
+
+/* SUCCESS MESSAGE */
+
+.success-message {
+    display: none;
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #e4efe3;
+    color: #315b35;
+    font-size: 13px;
+    border-left: 4px solid #4b8b50;
+}
+
+.dark-mode .success-message {
+    background-color: #304532;
+    color: #c5e6c7;
 }
 
 /* FOOTER */
