@@ -1,0 +1,267 @@
+
+/* GLOBAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f7f3ed;
+    color: #292522;
+    line-height: 1.7;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #f7f3ed;
+    border-bottom: 1px solid #ddd4c9;
+}
+
+.header-title {
+    font-size: 24px;
+    color: #702c3b;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-link {
+    color: #292522;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.nav-link:hover {
+    color: #702c3b;
+}
+
+/* HERO */
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 90px 12%;
+    min-height: 550px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-title {
+    font-family: Georgia, serif;
+    font-size: 55px;
+    color: #702c3b;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    font-size: 14px;
+    color: #746b64;
+    max-width: 450px;
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.profile-image {
+    width: 280px;
+    height: 350px;
+    object-fit: cover;
+    border: 7px solid white;
+}
+
+/* GENERAL SECTION */
+.section-title {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    color: #702c3b;
+    margin-bottom: 25px;
+}
+
+/* ABOUT */
+.about-section {
+    padding: 75px 15%;
+    background-color: #702c3b;
+    color: white;
+}
+
+.about-section .section-title {
+    color: #fff7ed;
+}
+
+.about-description {
+    font-size: 14px;
+    line-height: 2;
+    max-width: 800px;
+    color: #eee0da;
+}
+
+/* SKILLS */
+.skills-section {
+    padding: 80px 12%;
+}
+
+.skills-table-container {
+    overflow-x: auto;
+}
+
+.skills-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fffdf9;
+}
+
+.table-header {
+    background-color: #702c3b;
+    color: white;
+}
+
+.table-header th,
+.table-body td {
+    padding: 17px 20px;
+    text-align: left;
+    font-size: 13px;
+}
+
+.table-body td {
+    border-bottom: 1px solid #e5ddd4;
+}
+
+.table-row:hover {
+    background-color: #eee7de;
+}
+
+/* CONTACT */
+.contact-section {
+    padding: 80px 15%;
+    background-color: #eee7de;
+}
+
+.contact-form {
+    max-width: 600px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.form-label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.form-input,
+.form-textarea {
+    padding: 12px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    border: 1px solid #d5c9bd;
+    background-color: #fffdf9;
+    outline: none;
+}
+
+.form-input:focus,
+.form-textarea:focus {
+    border-color: #702c3b;
+}
+
+.form-textarea {
+    resize: vertical;
+}
+
+.submit-button {
+    padding: 13px 25px;
+    background-color: #702c3b;
+    color: white;
+    border: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.submit-button:hover {
+    background-color: #4d1d2a;
+}
+
+/* FOOTER */
+.footer {
+    padding: 22px;
+    background-color: #292522;
+    text-align: center;
+}
+
+.footer-text {
+    color: #eee7de;
+    font-size: 12px;
+}
+
+/* EXTRA */
+.extra-section {
+    padding: 20px;
+    background-color: #292522;
+    text-align: center;
+}
+
+.extra-title {
+    color: white;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-weight: normal;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar {
+        gap: 20px;
+    }
+
+    .hero-section {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 60px 8%;
+    }
+
+    .hero-title {
+        font-size: 42px;
+    }
+
+    .hero-description {
+        margin: auto;
+    }
+
+    .profile-image {
+        width: 220px;
+        height: 280px;
+    }
+
+    .about-section,
+    .skills-section,
+    .contact-section {
+        padding: 60px 8%;
+    }
+}

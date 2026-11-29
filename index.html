@@ -4,97 +4,167 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portofolio Cantika</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
     <!-- HEADER -->
-    <header>
-        <h1>Portofolio Pribadi</h1>
+    <header class="header">
+        <h1 class="header-title">Portofolio Pribadi</h1>
 
         <!-- NAVIGATION -->
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#contact">Contact</a>
+        <nav class="navbar">
+            <a href="#home" class="nav-link">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#contact" class="nav-link">Contact</a>
         </nav>
     </header>
 
-    <main>
+    <main class="main-content">
 
         <!-- HERO SECTION -->
-        <section id="home">
-            <h2>Hallo Saya Cantika!</h2>
-            <p>Saya merupakan mahasiswa semester 1 UIN Jakarta prodi Sistem Informasi</p>
+        <section id="home" class="hero-section">
 
-            <img src="foto-profil.jpeg" alt="Foto Profil Cantika" width="200">
+            <div class="hero-content">
+                <h2 class="hero-title">Hallo Saya Cantika!</h2>
+
+                <p class="hero-description">
+                    Saya merupakan mahasiswa semester 1 UIN Jakarta prodi Sistem Informasi
+                </p>
+            </div>
+
+            <div class="hero-image">
+                <img 
+                    src="foto-profil.jpeg" 
+                    alt="Foto Profil Cantika" 
+                    class="profile-image"
+                >
+            </div>
+
         </section>
 
         <!-- ABOUT SECTION -->
-        <section id="about">
-            <h2>About Me</h2>
-            <p>Halo! Nama saya Cantika. Saya adalah peserta Tech Class Web Dev 2026 yang sedang belajar mengembangkan kemampuan di bidang teknologi, khususnya dalam pembuatan website.
-            Saya memiliki motivasi untuk terus belajar, mencoba hal baru, dan mengembangkan kreativitas di dunia digital.</p>
+        <section id="about" class="about-section">
+
+            <h2 class="section-title">About Me</h2>
+
+            <p class="about-description">
+                Halo! Nama saya Cantika. Saya adalah peserta Tech Class Web Dev 2026 yang sedang belajar mengembangkan kemampuan di bidang teknologi, khususnya dalam pembuatan website.
+                Saya memiliki motivasi untuk terus belajar, mencoba hal baru, dan mengembangkan kreativitas di dunia digital.
+            </p>
+
         </section>
 
-        <!-- SKIILS SECTION -->
-        <section id="skills">
-            <h2>My Skills</h2>
+        <!-- SKILLS SECTION -->
+        <section id="skills" class="skills-section">
 
-            <table>
-                <tr>
-                    <th>No</th>
-                    <th>Nama Skills</th>
-                    <th>Tingkat Kemahiran</th>
-                </tr>
-                <tr>
-                    <th>1</th>
-                    <th>HTML</th>
-                    <th>Basic</th>
-                </tr>
-                <tr>
-                    <th>2</th>
-                    <th>Figma</th>
-                    <th>Intermediate</th>
-                </tr>
-                <tr>
-                    <th>3</th>
-                    <th>Blender</th>
-                    <th>Basic</th>
-                </tr>
-            </table>
+            <h2 class="section-title">My Skills</h2>
+
+            <div class="skills-table-container">
+                <table class="skills-table">
+
+                    <thead class="table-header">
+                        <tr>
+                            <th>No</th>
+                            <th>Nama Skills</th>
+                            <th>Tingkat Kemahiran</th>
+                        </tr>
+                    </thead>
+
+                    <tbody class="table-body">
+                        <tr class="table-row">
+                            <td>1</td>
+                            <td>HTML</td>
+                            <td>Basic</td>
+                        </tr>
+
+                        <tr class="table-row">
+                            <td>2</td>
+                            <td>Figma</td>
+                            <td>Intermediate</td>
+                        </tr>
+
+                        <tr class="table-row">
+                            <td>3</td>
+                            <td>Blender</td>
+                            <td>Basic</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+            </div>
+
         </section>
 
-        <!-- CONTACT SECTION-->
-        <section id="contact">
-            <h2>Contact Me</h2>
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="contact-section">
 
-            <form action="">
-                <label for="nama">Nama:</label><br>
-                <input type="text" id="nama"
-                name="nama" placeholder="Masukkan nama anda" required>
-                <br><br>
+            <h2 class="section-title">Contact Me</h2>
 
-                <label for="email">Email</label><br>
-                <input type="email" id="email"
-                name="email" placeholder="Masukkan email anda" required>
-                <br><br>
+            <form action="" class="contact-form">
 
-                <label for="pesan">Pesan</label><br>
-                <textarea name="pesan" id="pesan"
-                rows="5" placeholder="Masukkan pesan anda" required></textarea>
-                <br><br>
+                <div class="form-group">
+                    <label for="nama" class="form-label">Nama:</label>
 
-                <button type="submit">Kirim Pesan</button>
+                    <input 
+                        type="text" 
+                        id="nama"
+                        name="nama" 
+                        class="form-input"
+                        placeholder="Masukkan nama anda" 
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="email" class="form-label">Email</label>
+
+                    <input 
+                        type="email" 
+                        id="email"
+                        name="email" 
+                        class="form-input"
+                        placeholder="Masukkan email anda" 
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="pesan" class="form-label">Pesan</label>
+
+                    <textarea 
+                        name="pesan" 
+                        id="pesan"
+                        rows="5" 
+                        class="form-textarea"
+                        placeholder="Masukkan pesan anda" 
+                        required
+                    ></textarea>
+                </div>
+
+                <button type="submit" class="submit-button">
+                    Kirim Pesan
+                </button>
+
             </form>
+
         </section>
+
     </main>
 
     <!-- FOOTER -->
-    <footer>
-        <p>&copy; 2026 Cantika. All Rights Reserved</p>
+    <footer class="footer">
+        <p class="footer-text">
+            &copy; 2026 Cantika. All Rights Reserved
+        </p>
     </footer>
 
-    <h1>Hello World, saya Cantika, Peserta Tech Class Web Dev 2026!</h1> 
 </body>
 </html>
